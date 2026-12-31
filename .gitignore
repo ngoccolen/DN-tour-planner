@@ -4,6 +4,11 @@
 !.env.example
 !.env.test.example
 
+# 依頼主から受領した元データ
+/backend/data/spots.csv
+/backend/data/spots-food.csv
+/backend/data/spots-hotels.csv
+
 # Python
 __pycache__/
 .venv/
